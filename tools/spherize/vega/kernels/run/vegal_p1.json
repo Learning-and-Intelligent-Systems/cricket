@@ -1,0 +1,3 @@
+{"name": "Vegal", "urdf": "vega/vega_spherized.urdf", "srdf": "vega/vega.srdf", "end_effector": "tcp_left", "resolution": 32,
+ "template": "templates/fk_template_loop.hh", "subtemplates": [{"name": "ccfk", "template": "templates/ccfk_template_loop.hh"}],
+ "output": "vegal_p1.hh"}
